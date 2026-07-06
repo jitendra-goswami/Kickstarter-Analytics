@@ -73,4 +73,4 @@ This project helped in understanding crowdfunding market trends and demonstrated
 - Dashboard Development
 - Business Intelligence
 - Problem Solving
-- Analytical Thinking
+- Analytical Thinking 
