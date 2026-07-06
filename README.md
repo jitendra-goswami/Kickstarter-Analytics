@@ -1,24 +1,76 @@
-# Hi, I'm Jitendra Goswami
+# # 📈 Kickstarter Campaign Analysis Dashboard
 
-I completed my BCA in 2025 and I'm building my career in Data Analytics. I enjoy working with data, creating dashboards, and finding insights that help solve business problems.
+## 📌 Project Overview
+This project focuses on analyzing Kickstarter crowdfunding campaigns to identify key success factors, funding trends, and campaign performance. The objective of this project is to transform raw data into meaningful business insights through data analysis and visualization.
 
-## Skills
-- Excel
-- SQL
-- Power BI
+---
+
+## 🎯 Objectives
+- Analyze crowdfunding campaign performance.
+- Identify factors affecting project success and failure.
+- Understand funding trends and backer behavior.
+- Generate actionable business insights through data visualization.
+
+---
+
+## 🛠️ Tools & Technologies Used
+- Microsoft Excel
 - Tableau
-- Python (Basic)
+- Data Analysis
+- Data Visualization
+- Business Intelligence
 
-## Projects
+---
 
-### Insurance Analytics Dashboard
-- Analyzed insurance policy and customer data.
-- Created dashboards using Power BI and Excel.
-- Built KPIs such as total policies, customers, claim status, and premium growth.
+## 📊 Key Performance Indicators (KPIs)
+- Total Amount Raised
+- Project Success Rate
+- Total Number of Backers
+- Average Campaign Duration
+- Category-wise Performance
+- Country-wise Analysis
+- Successful vs Failed Projects
+- Funding Goal Achievement Rate
 
-### Kickstarter Campaign Analysis
-- Analyzed crowdfunding campaign data using Tableau.
-- Created visualizations for funding trends and project success rates.
+---
 
-## Connect
-LinkedIn: linkedin.com/in/jitender-goswami-0338522b3
+## 🔄 Project Workflow
+
+### Step 1: Data Collection
+- Collected Kickstarter campaign dataset.
+
+### Step 2: Data Cleaning
+- Performed data cleaning and preprocessing using Microsoft Excel.
+
+### Step 3: Data Analysis
+- Analyzed campaign performance, funding trends, and backer behavior.
+
+### Step 4: Data Visualization
+- Developed interactive dashboards using Tableau.
+
+### Step 5: Business Insights
+- Generated actionable insights and identified key success factors.
+
+---
+
+## 📈 Dashboard Insights
+- Analyzed project success rates across different categories.
+- Identified funding trends and campaign performance patterns.
+- Evaluated backer engagement and contribution behavior.
+- Compared successful and failed crowdfunding campaigns.
+
+---
+
+## 💡 Conclusion
+This project helped in understanding crowdfunding market trends and demonstrated the importance of data analysis and visualization in business decision-making.
+
+---
+
+## 🚀 Skills Demonstrated
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Dashboard Development
+- Business Intelligence
+- Problem Solving
+- Analytical Thinking
