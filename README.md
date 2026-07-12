@@ -1,21 +1,25 @@
-# # 📈 Kickstarter Campaign Analysis Dashboard
+# 📈 Kickstarter Campaign Analysis Dashboard
 
 ## 📌 Project Overview
-This project focuses on analyzing Kickstarter crowdfunding campaigns to identify key success factors, funding trends, and campaign performance. The objective of this project is to transform raw data into meaningful business insights through data analysis and visualization.
+This project analyzes Kickstarter crowdfunding campaigns to identify key success factors, funding trends, and campaign performance. The objective was to transform raw campaign data into meaningful business insights through data analysis and interactive dashboards.
 
 ---
 
 ## 🎯 Objectives
+
 - Analyze crowdfunding campaign performance.
-- Identify factors affecting project success and failure.
+- Identify factors influencing project success and failure.
 - Understand funding trends and backer behavior.
-- Generate actionable business insights through data visualization.
+- Generate actionable business insights through interactive dashboards.
 
 ---
 
 ## 🛠️ Tools & Technologies Used
+
 - Microsoft Excel
+- SQL (MySQL)
 - Tableau
+- Data Cleaning
 - Data Analysis
 - Data Visualization
 - Business Intelligence
@@ -23,9 +27,10 @@ This project focuses on analyzing Kickstarter crowdfunding campaigns to identify
 ---
 
 ## 📊 Key Performance Indicators (KPIs)
-- Total Amount Raised
-- Project Success Rate
-- Total Number of Backers
+
+- Total Amount Raised (**3.86B**)
+- Project Success Rate (**38.35%**)
+- Total Backers (**44.52M**)
 - Average Campaign Duration
 - Category-wise Performance
 - Country-wise Analysis
@@ -37,40 +42,45 @@ This project focuses on analyzing Kickstarter crowdfunding campaigns to identify
 ## 🔄 Project Workflow
 
 ### Step 1: Data Collection
-- Collected Kickstarter campaign dataset.
+- Collected Kickstarter crowdfunding campaign dataset.
 
-### Step 2: Data Cleaning
-- Performed data cleaning and preprocessing using Microsoft Excel.
+### Step 2: Data Preparation
+- Cleaned, validated, and transformed raw data using **Microsoft Excel**.
+- Imported the processed dataset into **MySQL** for structured analysis.
 
 ### Step 3: Data Analysis
-- Analyzed campaign performance, funding trends, and backer behavior.
+- Used **SQL** queries (Joins, Filtering, Grouping, Aggregation) to analyze campaign performance, funding trends, and backer behavior.
 
-### Step 4: Data Visualization
-- Developed interactive dashboards using Tableau.
+### Step 4: Dashboard Development
+- Developed interactive dashboards in **Tableau** to visualize KPIs and campaign performance.
 
 ### Step 5: Business Insights
-- Generated actionable insights and identified key success factors.
+- Generated actionable insights to identify factors contributing to successful crowdfunding campaigns.
 
 ---
 
 ## 📈 Dashboard Insights
-- Analyzed project success rates across different categories.
-- Identified funding trends and campaign performance patterns.
-- Evaluated backer engagement and contribution behavior.
+
+- Analyzed campaign success rates across different categories.
 - Compared successful and failed crowdfunding campaigns.
+- Identified funding trends and backer engagement patterns.
+- Evaluated campaign performance by country and funding goals.
 
 ---
 
 ## 💡 Conclusion
-This project helped in understanding crowdfunding market trends and demonstrated the importance of data analysis and visualization in business decision-making.
+
+The project demonstrated how **Excel, SQL, and Tableau** can be used together to transform raw crowdfunding data into meaningful business insights and support data-driven decision-making.
 
 ---
 
 ## 🚀 Skills Demonstrated
+
 - Data Cleaning
+- SQL Querying
 - Data Analysis
-- Data Visualization
 - Dashboard Development
+- Data Visualization
 - Business Intelligence
+- Analytical Thinking
 - Problem Solving
-- Analytical Thinking 
