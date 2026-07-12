@@ -1,86 +1,139 @@
 # 📈 Kickstarter Campaign Analysis Dashboard
 
-## 📌 Project Overview
-This project analyzes Kickstarter crowdfunding campaigns to identify key success factors, funding trends, and campaign performance. The objective was to transform raw campaign data into meaningful business insights through data analysis and interactive dashboards.
+A comprehensive Data Analytics project focused on analyzing Kickstarter crowdfunding campaigns to uncover funding trends, project performance, and success factors using Excel, SQL, Power BI, and Tableau.
 
 ---
 
-## 🎯 Objectives
+# 📌 Project Overview
+
+This project transforms raw Kickstarter campaign data into meaningful business insights through data cleaning, SQL analysis, KPI reporting, and interactive dashboards. The dashboards help analyze campaign performance, funding behavior, backer trends, and project success rates.
+
+---
+
+# 🎯 Business Objectives
 
 - Analyze crowdfunding campaign performance.
-- Identify factors influencing project success and failure.
-- Understand funding trends and backer behavior.
-- Generate actionable business insights through interactive dashboards.
+- Identify factors affecting project success and failure.
+- Evaluate funding trends and backer behavior.
+- Compare campaign performance across categories and countries.
+- Build interactive dashboards for business reporting.
 
 ---
 
-## 🛠️ Tools & Technologies Used
+# 🛠️ Tools & Technologies
 
 - Microsoft Excel
 - SQL (MySQL)
+- Power BI
 - Tableau
 - Data Cleaning
+- Data Validation
 - Data Analysis
 - Data Visualization
 - Business Intelligence
 
 ---
 
-## 📊 Key Performance Indicators (KPIs)
+# 📊 Key Performance Indicators (KPIs)
 
-- Total Amount Raised (**3.86B**)
-- Project Success Rate (**38.35%**)
-- Total Backers (**44.52M**)
-- Average Campaign Duration
-- Category-wise Performance
-- Country-wise Analysis
-- Successful vs Failed Projects
-- Funding Goal Achievement Rate
+- 💰 Total Amount Raised: **3.86 Billion**
+- 📈 Project Success Rate: **38.35%**
+- 👥 Total Backers: **44.52 Million**
+- 📅 Average Successful Campaign Duration: **34 Days**
+- 🌍 Country-wise Performance
+- 📂 Category-wise Analysis
+- 🎯 Goal Range Success Rate
+- 📊 Successful vs Failed Projects
+- 📈 Project Creation Trend
 
 ---
 
-## 🔄 Project Workflow
+# 🔄 Project Workflow
 
-### Step 1: Data Collection
+### 1️⃣ Data Collection
 - Collected Kickstarter crowdfunding campaign dataset.
 
-### Step 2: Data Preparation
-- Cleaned, validated, and transformed raw data using **Microsoft Excel**.
-- Imported the processed dataset into **MySQL** for structured analysis.
+### 2️⃣ Data Cleaning & Preparation
+- Cleaned and validated raw data using Microsoft Excel.
+- Removed duplicate and inconsistent records.
+- Standardized data for analysis.
+- Imported cleaned dataset into MySQL.
 
-### Step 3: Data Analysis
-- Used **SQL** queries (Joins, Filtering, Grouping, Aggregation) to analyze campaign performance, funding trends, and backer behavior.
+### 3️⃣ Data Analysis
+- Wrote SQL queries using Joins, Filtering, Group By, Aggregate Functions, and Sorting.
+- Analyzed campaign performance, funding trends, and backer behavior.
 
-### Step 4: Dashboard Development
-- Developed interactive dashboards in **Tableau** to visualize KPIs and campaign performance.
+### 4️⃣ Dashboard Development
+- Developed interactive dashboards using **Power BI** and **Tableau**.
+- Built dynamic filters, slicers, KPI cards, charts, and trend analysis.
 
-### Step 5: Business Insights
-- Generated actionable insights to identify factors contributing to successful crowdfunding campaigns.
+### 5️⃣ Business Insights
+Generated insights to identify:
 
----
-
-## 📈 Dashboard Insights
-
-- Analyzed campaign success rates across different categories.
-- Compared successful and failed crowdfunding campaigns.
-- Identified funding trends and backer engagement patterns.
-- Evaluated campaign performance by country and funding goals.
-
----
-
-## 💡 Conclusion
-
-The project demonstrated how **Excel, SQL, and Tableau** can be used together to transform raw crowdfunding data into meaningful business insights and support data-driven decision-making.
+- High-performing project categories
+- Funding trends
+- Success rate by goal range
+- Country-wise campaign performance
+- Backer contribution patterns
 
 ---
 
-## 🚀 Skills Demonstrated
+# 📈 Dashboard Insights
+
+- Identified the most successful crowdfunding categories.
+- Compared successful, failed, cancelled, and live campaigns.
+- Analyzed funding patterns over multiple years.
+- Evaluated campaign success by funding goal.
+- Identified top projects based on funding and backers.
+- Compared country-wise campaign performance.
+
+---
+
+# 📊 Dashboard Preview
+
+## 🔹 Power BI Dashboard
+
+![Kickstarter Power BI Dashboard](Kickstarter_PowerBI_Dashboard.png)
+
+---
+
+## 🔹 Tableau Dashboard 1
+
+![Kickstarter Tableau Dashboard 1](Kickstarter_Tableau_Dashboard.png)
+
+---
+
+## 🔹 Tableau Dashboard 2
+
+![Kickstarter Tableau Dashboard 2](Kickstarter_Tableau_Dashboard_2.png)
+
+---
+
+# 💡 Business Outcome
+
+This project demonstrates how **Excel, SQL, Power BI, and Tableau** can be combined to transform raw crowdfunding data into interactive dashboards and actionable business insights, supporting data-driven decision-making.
+
+---
+
+# 🚀 Skills Demonstrated
 
 - Data Cleaning
+- Data Validation
 - SQL Querying
-- Data Analysis
+- Data Transformation
+- Exploratory Data Analysis (EDA)
+- KPI Reporting
 - Dashboard Development
-- Data Visualization
 - Business Intelligence
+- Data Visualization
 - Analytical Thinking
 - Problem Solving
+
+---
+
+## 👨‍💻 Author
+
+**Jitendra Goswami**
+
+- LinkedIn: https://linkedin.com/in/jitender-goswami12
+- GitHub: https://github.com/jitendra-goswami
